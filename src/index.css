@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hot-pink: #7C52B5;
+  --color-hot-pink-dark: #59368C;
+  --color-lilac: #BFAEE0;
+  --color-lilac-soft: #EFEBF7;
+  --color-chrome: #E4E3E8;
+  --color-chrome-dark: #C9C5D0;
+  --color-cream: #FAF5EE;
+  --color-cream-soft: #FDFBF7;
+  --color-espresso: #2B2335;
+  --color-espresso-muted: #625A6B;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF5EE;
+    color: #2B2335;
+    font-family: "Poppins", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF5EE;
+    color: #2B2335;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7C52B5;
+    outline-offset: 2px;
+  }
+}
+
+/* Signature soft lavender-grey metallic surface utility */
+.chrome-surface {
+  background: linear-gradient(
+    135deg,
+    #F3F1F6 0%,
+    #E4E3E8 38%,
+    #FDFBF7 54%,
+    #DAD6E2 76%,
+    #ECE9F1 100%
+  );
+}
+
+/* Dreamy 35mm film-inspired natural color grading keeping skin warm & lifelike */
+.editorial-purple-img {
+  filter: contrast(0.97) brightness(1.01) saturate(0.93);
+}
+
+.editorial-purple-wash {
+  background: linear-gradient(
+    145deg,
+    rgba(191, 174, 224, 0.14) 0%,
+    rgba(250, 245, 238, 0.12) 55%,
+    rgba(228, 227, 232, 0.1) 100%
+  );
+  mix-blend-mode: soft-light;
+}
+
+.gloss-sheen {
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.55) 48%,
+    rgba(255, 255, 255, 0) 72%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

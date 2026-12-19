@@ -1,0 +1,6 @@
+{
+  "name": "The Aesthetic Alley",
+  "description": "Shop reusable salon-grade press-on and acrylic nails in French tips, chrome, cat eye, and minimal chic styles. Free US shipping over $50.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
